@@ -1,6 +1,6 @@
 context:
   name: apache-airflow-providers-apache-beam
-  version: "6.3.2"
+  version: "6.3.3"
 
 package:
   name: ${{ name|lower }}
@@ -8,7 +8,7 @@ package:
 
 source:
   url: https://pypi.org/packages/source/${{ name[0] }}/${{ name }}/apache_airflow_providers_apache_beam-${{ version }}.tar.gz
-  sha256: c3e79cfa55fb6115e1a38ff08cfd13bf6c81ad95442db24a0021fa978bfffaea
+  sha256: 2f19bb933a1deeab08fc23f7c3b454977185683b0146b95281c4e43f46fa5292
 
 build:
   noarch: python
